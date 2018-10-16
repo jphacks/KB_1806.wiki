@@ -6,7 +6,7 @@ Square製のRESTクライアントライブラリ
 ## Gson
 Googleが提供するJSONデータとJavaオブジェクトを相互に変換するためのライブラリ  
 今回はHTTPレスポンスのJSONデータをJavaオブジェクトに変換する際に使用  
-今回の開発ではkotlinとの相性がいいmoshiを使用
+今回の開発ではkotlinとの相性がいいmoshiを使用  
 `Models`にPOJOスキーマを設定し，そのスキーマに従って格納  
 `JSON形式→POJOの変換`には http://www.jsonschema2pojo.org/ を使用
 
